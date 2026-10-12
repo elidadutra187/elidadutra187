@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/elidadutra"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.elunalab.onrender.com"><img src="https://img.shields.io/badge/ElunaLab-Website-5B4B8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ElunaLab"></a>
+  <a href="https://elunalab.onrender.com"><img src="https://img.shields.io/badge/ElunaLab-Website-5B4B8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ElunaLab"></a>
   <a href="https://www.youtube.com/@elidadutra97"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
@@ -60,7 +60,7 @@ My work combines the strategic perspective of marketing and design with hands-on
 
 ### Connect
 
-For professional opportunities, partnerships and project discussions, find me on [LinkedIn](https://www.linkedin.com/in/elidadutra) or visit [ElunaLab](https://www.elunalab.onrender.com).
+For professional opportunities, partnerships and project discussions, find me on [LinkedIn](https://www.linkedin.com/in/elidadutra) or visit [ElunaLab](https://elunalab.onrender.com).
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=elidadutra187&color=5B4B8A&style=flat-square&label=Profile+views" alt="Profile views">
