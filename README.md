@@ -2,7 +2,7 @@
 
 # Élida Dutra
 
-**Digital Product Builder · E-commerce SaaS · Growth & Automation**
+**Founder, ELUNA Lab | E-commerce SaaS Developer | Growth & Automation**
 
 Building commerce software, connecting systems and turning operational problems into scalable digital products.
 
@@ -14,30 +14,34 @@ Brazil · Open to remote collaborations
 
 </div>
 
-## About
+## Building ELUNA Lab
 
-I work at the intersection of software product development, e-commerce operations, growth marketing and intelligent automation. Through **[ELUNA Lab](https://elunalab.com.br/)**, I develop and maintain commerce applications, from product discovery and UX to API integrations, deployment, billing and customer support.
+I develop commerce SaaS products that solve real merchant problems, combining platform integrations, product engineering, growth strategy and operational reliability.
 
-My approach combines business strategy, data analysis and AI-assisted engineering with practical experience in digital commerce.
+### Flagship product — Continuar pelo WhatsApp
 
-## ELUNA Lab — Product ecosystem
+A published commerce application that connects product and cart journeys to WhatsApp, preserving product details and purchase context.
 
-| Product | Core capability |
+**Product engineering:** storefront integration, subscription lifecycle, merchant onboarding and production support.
+
+### Featured applications
+
+| Product | Business value |
 | :--- | :--- |
-| Continuar pelo WhatsApp | Product and cart-to-WhatsApp conversion flows |
-| Catálogo em PDF | Automated product catalog generation |
-| Imagem em Lote | Bulk product image management and synchronization |
-| Personalize – Botão Comprar | Storefront purchase-button customization |
-| Peça Certa | Product compatibility and discovery |
-| Mega Menu | Advanced responsive storefront navigation |
-| CSV Importar Produtos | Structured catalog imports |
-| Organiza Estampas | Product variation and catalog organization |
-| Sheets | Spreadsheet-oriented commerce workflows |
-| Etiquetas | Product labeling workflows |
+| **Catálogo em PDF** | Generate shareable product catalogs for commerce and sales teams |
+| **Imagem em Lote** | Scale catalog image management and synchronization |
+| **Personalize – Botão Comprar** | Customize storefront purchase interactions |
+| **Mega Menu** | Build advanced responsive storefront navigation; currently in platform review/development |
 
-The ecosystem includes published applications and products at different stages of development and platform review. Visit the [official website](https://elunalab.com.br/) for current availability.
+[Explore the full ELUNA Lab portfolio](https://elunalab.com.br/)
 
-**Platforms:** Nuvemshop / Tiendanube · Yampi · Shopify (development)
+**Platform ecosystem:** Nuvemshop / Tiendanube · Yampi · Shopify (development)
+
+### Developer ecosystem contribution
+
+[**NubeSDK issue #725**](https://github.com/TiendaNube/nube-sdk/issues/725) — Proposed a native navigation replacement mechanism that respects Web Worker isolation. Feature request open for review.
+
+nt)
 
 ## Engineering focus
 
@@ -47,24 +51,16 @@ The ecosystem includes published applications and products at different stages o
 - **Product & growth:** UX, SEO, CRO, GA4, Google Tag Manager, Google Ads, Meta Ads and Looker Studio.
 - **Reliability:** debugging, billing reconciliation, API error handling and customer support workflows.
 
-## Selected repositories
+## Selected technical work
 
 | Repository | Focus |
 | :--- | :--- |
-| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Reusable commerce automation workflows |
-| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Structured product catalog SEO |
-| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Growth and performance analytics |
-| [Meta Ads Automation](https://github.com/elidadutra187/meta-ads-automation) | AI-assisted paid-media operations |
-| [WhatsApp CRM Flows](https://github.com/elidadutra187/whatsapp-crm-flows) | Messaging and CRM automation |
-| [Claude Skills](https://github.com/elidadutra187/claude-skills) | AI coding assistant workflows |
-| [SKU Image Sync](https://github.com/elidadutra187/SKU-Image-Sync) | Product image matching and synchronization |
-| [Tamanho Certo](https://github.com/elidadutra187/Tamanho-Certo) | Size-guide product exploration |
+| [SKU Image Sync](https://github.com/elidadutra187/SKU-Image-Sync) | Catalog image synchronization |
+| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Commerce integrations and reusable workflows |
+| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Structured catalog SEO |
+| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Commerce analytics |
 
-Repositories include prototypes, templates and implementations. Access and maturity vary by project.
-
-## Developer ecosystem contributions
-
-- [NubeSDK feature request #725](https://github.com/TiendaNube/nube-sdk/issues/725): proposing a platform-supported native navigation replacement mechanism that preserves Web Worker isolation.
+Additional prototypes and experiments are available in my [repositories](https://github.com/elidadutra187?tab=repositories).
 
 ## Background
 
