@@ -1,91 +1,51 @@
-<div align="center">
+![Élida Dutra — Founder and Commerce Product Developer](assets/profile-hero.svg)
 
-# Élida Dutra
+[**ELUNA Lab ↗**](https://elunalab.com.br/) · [LinkedIn ↗](https://www.linkedin.com/in/elidadutra) · [Product demos ↗](https://www.youtube.com/@elidadutra97)
 
-### Founder & Product Developer at ELUNA Lab
+## From storefront problems to production software
 
-**Commerce SaaS · Integrations · Automation · Growth Engineering**
+I build and operate commerce applications through **ELUNA Lab**, combining product development with hands-on experience in merchant operations, growth and analytics.
 
-I build software that helps merchants sell more efficiently and operate at scale.
+<table>
+<tr><td width="33%"><h3>Nuvemshop</h3>Published apps</td><td width="33%"><h3>Yampi</h3>Published apps</td><td width="33%"><h3>Shopify</h3>In development</td></tr>
+</table>
 
-[![ELUNA Lab](https://img.shields.io/badge/Explore_ELUNA_Lab-164E63?style=for-the-badge)](https://elunalab.com.br/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/elidadutra)
-[![YouTube](https://img.shields.io/badge/Product_Demos-24292F?style=for-the-badge&logo=youtube)](https://www.youtube.com/@elidadutra97)
+## Product spotlight
 
-</div>
+<table>
+<tr><td colspan="2"><sub>01 / FLAGSHIP · COMMERCIAL APPLICATION</sub><h2>Continuar pelo WhatsApp</h2>Connects product and cart journeys to assisted sales on WhatsApp, carrying purchase context into the conversation.<br/><br/><strong>Behind the product:</strong> storefront integration, merchant onboarding, subscription lifecycle, webhooks and production support.<br/><br/><a href="https://elunalab.com.br/">Explore ELUNA Lab ↗</a></td></tr>
+<tr><td width="50%"><sub>02 / SALES ENABLEMENT</sub><h3>Catálogo em PDF</h3>Turns product catalogs into shareable sales materials.</td><td width="50%"><sub>03 / CATALOG OPERATIONS</sub><h3>Imagem em Lote</h3>Reduces manual work in product image management.</td></tr>
+<tr><td><sub>04 / STOREFRONT UX</sub><h3>Personalize</h3>Adapts purchase-button interactions to merchant needs.</td><td><sub>05 / IN DEVELOPMENT &amp; REVIEW</sub><h3>Mega Menu</h3>Responsive navigation, category hierarchies and richer product discovery.</td></tr>
+</table>
+
+## Engineering notes
+
+**Native storefront navigation — NubeSDK**  
+A practical limitation encountered while developing Mega Menu: the supported header slot adds navigation rather than replacing it. I proposed a native replacement mechanism that preserves Web Worker isolation.
+
+[Read feature request #725 ↗](https://github.com/TiendaNube/nube-sdk/issues/725) · Submitted for review
+
+**Operating commerce SaaS**  
+My work extends beyond shipping interfaces: handling OAuth and webhooks, reconciling subscription states, investigating API failures and maintaining production infrastructure.
+
+## Technical toolkit
+
+`JavaScript / TypeScript` · `Python` · `PostgreSQL` · `REST APIs` · `OAuth` · `Webhooks`  
+`Neon` · `Railway` · `Render` · `n8n` · `GA4 / GTM` · `Looker Studio`
+
+## Selected code
+
+| Repository | Practical focus |
+| :--- | :--- |
+| [SKU Image Sync](https://github.com/elidadutra187/SKU-Image-Sync) | Catalog image matching |
+| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Reusable integration workflows |
+| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Catalog SEO |
+| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Performance analytics |
+
+## Beyond software
+
+Philosophy — UNESP · Pedagogy — UNIVESP (in progress). My background in critical thinking, education, design and growth informs how I approach software: start with the problem, understand the system, build for the people using it.
 
 ---
 
-## 01 / Featured venture
-
-### [ELUNA Lab](https://elunalab.com.br/)
-
-An independent commerce software studio developing applications for online merchants. I work across the product lifecycle: discovery, UX, integrations, deployment, monetization and production support.
-
-| Platform | Ecosystem |
-| :--- | :--- |
-| Nuvemshop / Tiendanube | Published applications and ongoing development |
-| Yampi | Published applications and ongoing development |
-| Shopify | Development |
-
-### Flagship — Continuar pelo WhatsApp
-
-A commercial application connecting storefront product and cart journeys to WhatsApp, preserving purchase context and simplifying assisted sales.
-
-**Engineering scope:** storefront integrations, merchant onboarding, subscription management, webhooks and production troubleshooting.
-
-### Selected products
-
-| Product | Merchant problem solved |
-| :--- | :--- |
-| **Catálogo em PDF** | Turn product catalogs into shareable sales materials |
-| **Imagem em Lote** | Reduce manual work in product image management |
-| **Personalize – Botão Comprar** | Adapt purchase interactions to store requirements |
-| **Mega Menu** | Create richer, responsive storefront navigation — under development and platform review |
-
-[View the complete product portfolio →](https://elunalab.com.br/)
-
-## 02 / Engineering in practice
-
-| Domain | Work |
-| :--- | :--- |
-| Platform integrations | REST APIs, OAuth, webhooks, catalog synchronization |
-| SaaS operations | Subscription lifecycle, billing reconciliation, merchant support |
-| Infrastructure | PostgreSQL, Neon, Railway, Render, deployment and monitoring |
-| Storefront engineering | JavaScript, TypeScript, responsive interfaces, SDK integrations |
-| Automation & intelligence | Python, n8n, AI-assisted engineering and operational workflows |
-| Growth engineering | SEO, CRO, GA4, GTM, paid media and performance analytics |
-
-## 03 / Developer ecosystem
-
-**[NubeSDK — Feature request #725](https://github.com/TiendaNube/nube-sdk/issues/725)**
-
-Proposed a native mechanism for replacing storefront navigation while preserving the SDK's Web Worker security model. Submitted for platform review; not an implemented SDK feature.
-
-## 04 / Selected technical repositories
-
-- [SKU Image Sync](https://github.com/elidadutra187/SKU-Image-Sync) — Product image matching and synchronization.
-- [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) — Reusable integration workflows.
-- [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) — Structured catalog SEO.
-- [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) — Performance analytics.
-
-These repositories include implementations, templates and prototypes at different stages of maturity.
-
-## 05 / Background
-
-My multidisciplinary background combines e-commerce, performance marketing, analytics, UX and software product development.
-
-- Philosophy — UNESP, Brazil.
-- Pedagogy — UNIVESP, in progress.
-
-Interested in remote collaboration on commerce infrastructure, SaaS products and intelligent automation.
-
----
-
-<div align="center">
-
-**Build useful products. Simplify complex operations. Measure what matters.**
-
-[ELUNA Lab](https://elunalab.com.br/) · [LinkedIn](https://www.linkedin.com/in/elidadutra)
-
-</div>
+**Brazil · Open to remote product, commerce and automation collaborations.**
