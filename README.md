@@ -37,10 +37,14 @@ My work extends beyond shipping interfaces: handling OAuth and webhooks, reconci
 
 | Repository | Practical focus |
 | :--- | :--- |
-| [SKU Image Sync](https://github.com/elidadutra187/SKU-Image-Sync) | Catalog image matching |
+| [PDF Product Generator](https://github.com/elidadutra187/pdf-product-generator) | Programmatic PDF creation |
 | [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Reusable integration workflows |
 | [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Catalog SEO |
 | [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Performance analytics |
+
+## Research & interactive data visualization
+
+[Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede) — academic research on actor-network theory and the sociotechnical materiality of networked education, with an [interactive conceptual map](https://mapa-interativo-production.up.railway.app/).
 
 ## Beyond software
 
