@@ -10,6 +10,8 @@ I build and operate commerce applications through **ELUNA Lab**, combining produ
 <tr><td width="33%"><h3>Nuvemshop</h3>Published apps</td><td width="33%"><h3>Yampi</h3>Published apps</td><td width="33%"><h3>Shopify</h3>In development</td></tr>
 </table>
 
+[**Explore the ELUNA Lab engineering portfolio**](portfolio/eluna-lab.md)
+
 ## Product spotlight
 
 <table>
