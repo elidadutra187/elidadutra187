@@ -1,57 +1,73 @@
 ![Élida Dutra — Founder and Commerce Product Developer](assets/profile-hero.svg)
 
-[**ELUNA Lab ↗**](https://elunalab.com.br/) · [LinkedIn ↗](https://www.linkedin.com/in/elidadutra) · [Product demos ↗](https://www.youtube.com/@elidadutra97)
+[Português](README.md) · [English](README.en.md)
 
-## From storefront problems to production software
+**Founder @ ELUNA Lab | E-commerce Software, AI Engineering, Growth & Automation**
 
-I build and operate commerce applications through **ELUNA Lab**, combining product development with hands-on experience in merchant operations, growth and analytics.
+[ELUNA Lab ↗](https://elunalab.com.br/) · [Portfólio ↗](https://elidadutra187.github.io/)
+· [LinkedIn ↗](https://www.linkedin.com/in/elidadutra)
 
-<table>
-<tr><td width="33%"><h3>Nuvemshop</h3>Published apps</td><td width="33%"><h3>Yampi</h3>Published apps</td><td width="33%"><h3>Shopify</h3>In development</td></tr>
-</table>
+## Da operação da loja ao software em produção
 
-[**Explore the ELUNA Lab engineering portfolio**](portfolio/eluna-lab.md)
+Construo e opero aplicações de e-commerce pela **ELUNA Lab**, conectando
+engenharia de software à experiência prática em catálogo, atendimento, Growth
+e analytics. Meu trabalho inclui interfaces de vitrine, integrações, OAuth,
+webhooks, consistência de estados e investigação de falhas em produção.
 
-## Product spotlight
+[**Explorar o portfólio de produtos e engenharia**](https://github.com/elidadutra187/eluna-lab-showcase)
+· [Demos locais e independentes](https://elidadutra187.github.io/eluna-lab-showcase/demos/)
 
-<table>
-<tr><td colspan="2"><sub>01 / FLAGSHIP · COMMERCIAL APPLICATION</sub><h2>Continuar pelo WhatsApp</h2>Connects product and cart journeys to assisted sales on WhatsApp, carrying purchase context into the conversation.<br/><br/><strong>Behind the product:</strong> storefront integration, merchant onboarding, subscription lifecycle, webhooks and production support.<br/><br/><a href="https://elunalab.com.br/">Explore ELUNA Lab ↗</a></td></tr>
-<tr><td width="50%"><sub>02 / SALES ENABLEMENT</sub><h3>Catálogo em PDF</h3>Turns product catalogs into shareable sales materials.</td><td width="50%"><sub>03 / CATALOG OPERATIONS</sub><h3>Imagem em Lote</h3>Reduces manual work in product image management.</td></tr>
-<tr><td><sub>04 / STOREFRONT UX</sub><h3>Personalize</h3>Adapts purchase-button interactions to merchant needs.</td><td><sub>05 / IN DEVELOPMENT &amp; REVIEW</sub><h3>Mega Menu</h3>Responsive navigation, category hierarchies and richer product discovery.</td></tr>
-</table>
+## Produtos
 
-## Engineering notes
+Continuar pelo WhatsApp, Catálogo em PDF, Imagem em Lote, Botão Comprar, Sheets,
+Peça Certa, CSV Importar Produtos, Etiquetas, Organiza Estampa e Mega Menu.
 
-**Native storefront navigation — NubeSDK**  
-A practical limitation encountered while developing Mega Menu: the supported header slot adds navigation rather than replacing it. I proposed a native replacement mechanism that preserves Web Worker isolation.
+Há produtos publicados na Nuvemshop e na Yampi; outros estão em análise,
+homologação ou desenvolvimento. Shopify permanece em desenvolvimento nos
+estados consultados. [Disponibilidade por aplicativo e fontes](https://github.com/elidadutra187/eluna-lab-showcase#produtos-e-estados-consultados)
+— consulta em 30/11/2026. Não confundo um piloto online com aprovação no marketplace.
 
-[Read feature request #725 ↗](https://github.com/TiendaNube/nube-sdk/issues/725) · Submitted for review
+## Trabalho técnico selecionado
 
-**Operating commerce SaaS**  
-My work extends beyond shipping interfaces: handling OAuth and webhooks, reconciling subscription states, investigating API failures and maintaining production infrastructure.
+| Projeto | Foco verificável |
+|---|---|
+| [ELUNA Lab Showcase](https://github.com/elidadutra187/eluna-lab-showcase) | Produtos reais, arquitetura conceitual e demos independentes. |
+| [Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede) | Pesquisa acadêmica e mapa conceitual interativo. |
+| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Métricas com premissas explícitas, testes e dashboard fictício. |
+| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Associações por SKU/ID, validação e dry-run por padrão. |
+| [Complete App Builder Skills](https://github.com/elidadutra187/Complete-App-Builder-Skills) | Cinco skills para produto, UX, acessibilidade e arquitetura. |
+| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Onze workflows de revisão com fixtures e testes offline. |
 
-## Technical toolkit
+Também mantenho o [PDF Product Generator](https://github.com/elidadutra187/pdf-product-generator),
+com templates, testes e PDFs fictícios gerados; e os
+[roteiros de WhatsApp CRM](https://github.com/elidadutra187/whatsapp-crm-flows),
+com consentimento, opt-out e escalonamento humano.
 
-`JavaScript / TypeScript` · `Python` · `PostgreSQL` · `REST APIs` · `OAuth` · `Webhooks`  
-`Neon` · `Railway` · `Render` · `n8n` · `GA4 / GTM` · `Looker Studio`
+## Engenharia, IA e integração
 
-## Selected code
+JavaScript / TypeScript · Python · PostgreSQL · REST · OAuth · Webhooks
 
-| Repository | Practical focus |
-| :--- | :--- |
-| [PDF Product Generator](https://github.com/elidadutra187/pdf-product-generator) | Programmatic PDF creation |
-| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Reusable integration workflows |
-| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Catalog SEO |
-| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Performance analytics |
+Nuvemshop / NubeSDK · Yampi · integrações Shopify em desenvolvimento · n8n
 
-## Research & interactive data visualization
+Railway · Neon · Render · GA4 / GTM · Looker Studio
 
-[Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede) — academic research on actor-network theory and the sociotechnical materiality of networked education, with an [interactive conceptual map](https://mapa-interativo-production.up.railway.app/).
+IA aplicada a fluxos com validação de entradas e saídas, identidade estável,
+estado de execução e custos explícitos. Software comercial permanece privado;
+os exemplos públicos usam dados fictícios e documentam seus limites.
 
-## Beyond software
+**Contribuição externa — NubeSDK:** abri a
+[issue #725](https://github.com/TiendaNube/nube-sdk/issues/725) para discutir
+substituição da navegação principal dentro das restrições do SDK. Está aberta
+na consulta de 30/11/2026; é uma proposta de requisito, não código aceito no projeto.
 
-Philosophy — UNESP · Pedagogy — UNIVESP (in progress). My background in critical thinking, education, design and growth informs how I approach software: start with the problem, understand the system, build for the people using it.
+## Pesquisa e formação
 
----
+[Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede)
+investiga materialidade sociotécnica e educação em rede, com
+[mapa conceitual interativo](https://mapa-interativo-production.up.railway.app/).
 
-**Brazil · Open to remote product, commerce and automation collaborations.**
+Filosofia — UNESP · Pedagogia — UNIVESP (em curso). Educação, pensamento
+crítico, design e experiência operacional informam como investigo problemas
+e construo sistemas para pessoas.
+
+**Brasil · Colaboração remota em produto, software de e-commerce, IA e automação.**
