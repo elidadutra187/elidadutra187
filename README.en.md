@@ -14,18 +14,20 @@ My focus is **product, digital commerce, APIs, automation, analytics and applied
 
 ## ELUNA Lab: real products
 
+**10 proprietary apps · 429 reported installs · 5/5 reported average rating** — company-reported figures on the [ELUNA Lab website](https://elunalab.com.br/) when consulted 18 December 2026; not independently confirmed active subscribers or unique stores.
+
 The [product and engineering showcase](https://github.com/elidadutra187/eluna-lab-showcase) documents ten initiatives, with case studies, official product media, independent demos and conceptual architecture.
 
 | Assisted commerce | Catalog distribution |
 | --- | --- |
-| [<img src="https://elunalab.com.br/assets/app-continuar-whatsapp.png" width="230" alt="Official Continuar pelo WhatsApp product media">](https://elunalab.com.br/apps/continuar-whatsapp) | [<img src="https://elunalab.com.br/assets/app-catalogo-pdf.png" width="230" alt="Official Catalog PDF product media">](https://elunalab.com.br/apps/catalogo-pdf) |
-| **Continuar pelo WhatsApp** — carry shopping context into assisted sales. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/continuar-whatsapp.md) · [Video](https://www.youtube.com/watch?v=3rAoULTBjBg) | **Catalog PDF** — prepare and share product catalogs. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) · [Video](https://www.youtube.com/watch?v=UfyYCWCTO60) |
-| [<img src="https://elunalab.com.br/assets/app-imagem-em-lote.png" width="230" alt="Official bulk images product media">](https://elunalab.com.br/apps/imagem-em-lote) | [<img src="https://elunalab.com.br/assets/app-sheets.png" width="230" alt="Official Sheets product media">](https://elunalab.com.br/apps/sheets) |
+| [<img src="https://www.nuvemshop.com.br/_next/image?url=https%3A%2F%2Ftiendanube.s3.amazonaws.com%2Fapps%2F35164%2Fscreenshots%2F30%2Fpt-BR%2F11.webp&amp;w=3840&amp;q=75" width="320" alt="Official Continuar pelo WhatsApp product media">](https://elunalab.com.br/apps/continuar-whatsapp) | [<img src="https://www.nuvemshop.com.br/_next/image?url=https%3A%2F%2Ftiendanube.s3.amazonaws.com%2Fapps%2F47317%2Fscreenshots%2F30%2Fpt-BR%2F01-apresentacao-pt-es.webp&amp;w=3840&amp;q=75" width="320" alt="Official Catalog PDF product media">](https://elunalab.com.br/apps/catalogo-pdf) |
+| **Continuar pelo WhatsApp** — carry shopping context into assisted sales. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/continuar-pelo-whatsapp) · [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/continuar-whatsapp.md) · [Video](https://www.youtube.com/watch?v=3rAoULTBjBg) | **Catalog PDF** — prepare and share product catalogs. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) · [Video](https://www.youtube.com/watch?v=UfyYCWCTO60) |
+| [<img src="https://elunalab.com.br/assets/app-imagem-em-lote.png" width="120" alt="Official bulk images product media">](https://elunalab.com.br/apps/imagem-em-lote) | [<img src="https://elunalab.com.br/assets/app-sheets.png" width="120" alt="Official Sheets product media">](https://elunalab.com.br/apps/sheets) |
 | **Bulk Images** — review image associations by stable product identifier. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/imagem-em-lote.md) · [Video](https://www.youtube.com/watch?v=J5i4GKE66hE) | **Sheets** — connect store operations with spreadsheet workflows. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/sheets.md) · [Video](https://www.youtube.com/watch?v=liQoLpnfM3I) |
 
 Also explore Buy Button, Peça Certa ([Nuvemshop listing](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/peca-certa)), CSV Products, Product Labels, Organiza Estampa and Mega Menu. [Platform availability and sources](https://github.com/elidadutra187/eluna-lab-showcase#produtos-e-estados-consultados). Published, under review and development are distinct states.
 
-*Images are official public product media, not merchant account screenshots.*
+*Official Nuvemshop marketplace gallery artwork and app icons. Interfaces in the gallery are presentation materials, not new merchant account screenshots.*
 
 ## Selected public work
 
