@@ -14,18 +14,20 @@ Meu foco: **produto, e-commerce, integrações, automação, analytics e IA apli
 
 ## ELUNA Lab: produtos reais
 
+**10 apps próprios · 429 instalações reportadas · 5/5 de média reportada** — indicadores divulgados no [site da ELUNA Lab](https://elunalab.com.br/) na consulta de 18/12/2026; não equivalem a assinantes ativos ou lojas únicas.
+
 O [showcase de produtos e engenharia](https://github.com/elidadutra187/eluna-lab-showcase) documenta dez iniciativas, com estudos de caso, materiais públicos dos apps, demonstrações independentes e arquitetura conceitual.
 
 | Atendimento e conversão | Catálogo e distribuição |
 | --- | --- |
-| [<img src="https://elunalab.com.br/assets/app-continuar-whatsapp.png" width="230" alt="Material oficial Continuar pelo WhatsApp">](https://elunalab.com.br/apps/continuar-whatsapp) | [<img src="https://elunalab.com.br/assets/app-catalogo-pdf.png" width="230" alt="Material oficial Catálogo PDF">](https://elunalab.com.br/apps/catalogo-pdf) |
-| **Continuar pelo WhatsApp** — contexto de compra para atendimento assistido. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/continuar-whatsapp.md) · [Vídeo](https://www.youtube.com/watch?v=3rAoULTBjBg) | **Catálogo PDF** — apresentação e compartilhamento do catálogo. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) · [Vídeo](https://www.youtube.com/watch?v=UfyYCWCTO60) |
-| [<img src="https://elunalab.com.br/assets/app-imagem-em-lote.png" width="230" alt="Material oficial Imagem em Lote">](https://elunalab.com.br/apps/imagem-em-lote) | [<img src="https://elunalab.com.br/assets/app-sheets.png" width="230" alt="Material oficial Sheets">](https://elunalab.com.br/apps/sheets) |
+| [<img src="https://www.nuvemshop.com.br/_next/image?url=https%3A%2F%2Ftiendanube.s3.amazonaws.com%2Fapps%2F35164%2Fscreenshots%2F30%2Fpt-BR%2F11.webp&amp;w=3840&amp;q=75" width="320" alt="Material oficial Continuar pelo WhatsApp">](https://elunalab.com.br/apps/continuar-whatsapp) | [<img src="https://www.nuvemshop.com.br/_next/image?url=https%3A%2F%2Ftiendanube.s3.amazonaws.com%2Fapps%2F47317%2Fscreenshots%2F30%2Fpt-BR%2F01-apresentacao-pt-es.webp&amp;w=3840&amp;q=75" width="320" alt="Material oficial Catálogo PDF">](https://elunalab.com.br/apps/catalogo-pdf) |
+| **Continuar pelo WhatsApp** — contexto de compra para atendimento assistido. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/continuar-pelo-whatsapp) · [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/continuar-whatsapp.md) · [Vídeo](https://www.youtube.com/watch?v=3rAoULTBjBg) | **Catálogo PDF** — apresentação e compartilhamento do catálogo. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) · [Vídeo](https://www.youtube.com/watch?v=UfyYCWCTO60) |
+| [<img src="https://elunalab.com.br/assets/app-imagem-em-lote.png" width="120" alt="Material oficial Imagem em Lote">](https://elunalab.com.br/apps/imagem-em-lote) | [<img src="https://elunalab.com.br/assets/app-sheets.png" width="120" alt="Material oficial Sheets">](https://elunalab.com.br/apps/sheets) |
 | **Imagem em Lote** — associação de imagens e revisão por identificador. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/imagem-em-lote.md) · [Vídeo](https://www.youtube.com/watch?v=J5i4GKE66hE) | **Sheets** — integração entre operações de loja e planilhas. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/sheets.md) · [Vídeo](https://www.youtube.com/watch?v=liQoLpnfM3I) |
 
 Acompanhe também Botão Comprar, Peça Certa ([listagem Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/peca-certa)), CSV Importar Produtos, Etiquetas, Organiza Estampa e Mega Menu. [Disponibilidade por plataforma e fontes](https://github.com/elidadutra187/eluna-lab-showcase#produtos-e-estados-consultados). Produtos em homologação, desenvolvimento e publicação são estados distintos.
 
-*As imagens são materiais oficiais públicos, não capturas de contas de lojistas.*
+*Artes da galeria pública Nuvemshop e ícones oficiais. As interfaces apresentadas na galeria são materiais de divulgação, não novas capturas de contas de lojistas.*
 
 ## Projetos públicos em destaque
 
