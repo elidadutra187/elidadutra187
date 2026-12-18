@@ -1,64 +1,68 @@
-![Élida Dutra — Founder and Commerce Product Developer](assets/profile-hero.svg)
+![Élida Dutra — I turn commerce problems into software](assets/profile-hero.svg)
+
+**Founder @ ELUNA Lab · E-commerce Product & Growth Engineering · AI & Automation**
 
 [Português](README.md) · [English](README.en.md)
 
-**Founder @ ELUNA Lab | E-commerce Software, AI Engineering, Growth & Automation**
+[Portfolio](https://elidadutra187.github.io/index.en.html) · [ELUNA Lab](https://elunalab.com.br/) · [LinkedIn](https://www.linkedin.com/in/elidadutra) · [Interactive demos](https://elidadutra187.github.io/eluna-lab-showcase/demos/)
 
-[ELUNA Lab ↗](https://elunalab.com.br/) · [Portfolio ↗](https://elidadutra187.github.io/)
-· [LinkedIn ↗](https://www.linkedin.com/in/elidadutra)
+## From commerce strategy to software operations
 
-## From storefront operations to production software
+I founded ELUNA Lab to turn real commerce problems into products, combining growth strategy, business context, user experience and software engineering. I work across problem discovery, product development, platform integration, launch and ongoing operations.
 
-I build and operate commerce applications through ELUNA Lab, combining software
-engineering with practical catalog, merchant support, Growth and analytics
-experience. My work includes storefront interfaces, integrations, OAuth,
-webhooks, lifecycle consistency and production failure investigation.
+My focus is **product, digital commerce, APIs, automation, analytics and applied AI** — with attention to data identity, platform boundaries and the people using the system.
 
-[**Explore the independent product and engineering showcase**](https://github.com/elidadutra187/eluna-lab-showcase).
-Some products are published on Nuvemshop and Yampi; others are under review,
-homologation or development. Shopify versions remain in development in the
-checked sources. [Product-level status and sources](https://github.com/elidadutra187/eluna-lab-showcase#produtos-e-estados-consultados)
-were checked on 30 November 2026. A running pilot is not marketplace approval.
+## ELUNA Lab: real products
 
-## Selected work
+The [product and engineering showcase](https://github.com/elidadutra187/eluna-lab-showcase) documents ten initiatives, with case studies, official product media, independent demos and conceptual architecture.
 
-| Project | Focus |
-|---|---|
-| [ELUNA Lab Showcase](https://github.com/elidadutra187/eluna-lab-showcase) | Real products, conceptual architecture and independent demos. |
-| [Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede) | Academic research and an interactive conceptual map. |
-| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Metrics with explicit assumptions, tests and a fictional-data dashboard. |
-| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | SKU/ID identity, validation and dry-run by default. |
-| [Complete App Builder Skills](https://github.com/elidadutra187/Complete-App-Builder-Skills) | Five skills for product, UX, accessibility and architecture. |
-| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Eleven review workflows with fixtures and offline tests. |
+| Assisted commerce | Catalog distribution |
+| --- | --- |
+| [<img src="https://elunalab.com.br/assets/app-continuar-whatsapp.png" width="230" alt="Official Continuar pelo WhatsApp product media">](https://elunalab.com.br/apps/continuar-whatsapp) | [<img src="https://elunalab.com.br/assets/app-catalogo-pdf.png" width="230" alt="Official Catalog PDF product media">](https://elunalab.com.br/apps/catalogo-pdf) |
+| **Continuar pelo WhatsApp** — carry shopping context into assisted sales. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/continuar-whatsapp.md) · [Video](https://www.youtube.com/watch?v=3rAoULTBjBg) | **Catalog PDF** — prepare and share product catalogs. [Marketplace](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) · [Video](https://www.youtube.com/watch?v=UfyYCWCTO60) |
+| [<img src="https://elunalab.com.br/assets/app-imagem-em-lote.png" width="230" alt="Official bulk images product media">](https://elunalab.com.br/apps/imagem-em-lote) | [<img src="https://elunalab.com.br/assets/app-sheets.png" width="230" alt="Official Sheets product media">](https://elunalab.com.br/apps/sheets) |
+| **Bulk Images** — review image associations by stable product identifier. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/imagem-em-lote.md) · [Video](https://www.youtube.com/watch?v=J5i4GKE66hE) | **Sheets** — connect store operations with spreadsheet workflows. [Case](https://github.com/elidadutra187/eluna-lab-showcase/blob/main/case-studies/sheets.md) · [Video](https://www.youtube.com/watch?v=liQoLpnfM3I) |
 
-Also: [PDF Product Generator](https://github.com/elidadutra187/pdf-product-generator)
-with reusable layouts and generated fictional examples, and
-[WhatsApp CRM flows](https://github.com/elidadutra187/whatsapp-crm-flows)
-covering current consent, opt-out and human handoff.
+Also explore Buy Button, Peça Certa ([Nuvemshop listing](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/peca-certa)), CSV Products, Product Labels, Organiza Estampa and Mega Menu. [Platform availability and sources](https://github.com/elidadutra187/eluna-lab-showcase#produtos-e-estados-consultados). Published, under review and development are distinct states.
 
-## Toolkit and engineering practice
+*Images are official public product media, not merchant account screenshots.*
 
-JavaScript / TypeScript, Python, PostgreSQL, REST APIs, OAuth and webhooks.
-Nuvemshop/NubeSDK, Yampi, Shopify integration work in development, n8n,
-Railway, Neon, Render, GA4/GTM and Looker Studio.
+## Selected public work
 
-I apply AI to bounded workflows with validated input/output, stable identities,
-execution state and explicit cost assumptions. Commercial source stays private;
-public examples use fictional data and state their implementation limits.
+| Project | Evidence |
+| --- | --- |
+| [ELUNA Lab Showcase](https://github.com/elidadutra187/eluna-lab-showcase) | Product, integration, UX, demos and engineering decisions |
+| [Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit) | Acquisition metrics, funnels, LTV and a fictional-data dashboard |
+| [n8n E-commerce Automations](https://github.com/elidadutra187/n8n-ecommerce-automations) | Eleven offline workflows, validation and dry-run plans |
+| [Complete App Builder Skills](https://github.com/elidadutra187/Complete-App-Builder-Skills) | Five AI skills covering product, accessible UX and architecture |
+| [SEO Bulk Generator](https://github.com/elidadutra187/seo-bulk-generator) | Assisted generation, SKU/ID identity and review before execution |
+| [PDF Product Generator](https://github.com/elidadutra187/pdf-product-generator) | Reusable layouts, composition and reproducible examples |
 
-**External contribution:** [NubeSDK issue #725](https://github.com/TiendaNube/nube-sdk/issues/725)
-proposes a supported way to replace primary storefront navigation. I opened
-the request; it remained open on the checked date. This is a requirement/design
-discussion, not an accepted SDK code contribution.
+[WhatsApp CRM flows](https://github.com/elidadutra187/whatsapp-crm-flows) · [Claude Agents Library](https://github.com/elidadutra187/claude-agents-library) · [Looker Studio](https://github.com/elidadutra187/looker-studio-templates)
 
-## Research and background
+## Applied AI and engineering practice
 
-[Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede)
-explores sociotechnical materiality and networked education through an
-[interactive conceptual map](https://mapa-interativo-production.up.railway.app/).
+- **Product engineering:** storefront interfaces, REST APIs, OAuth, webhooks, PostgreSQL and tenant isolation.
+- **Growth and data:** GA4, GTM, Looker Studio, SEO, CRM, paid media and funnel analysis.
+- **Automation and AI:** Claude, Codex, Copilot, n8n and workflows with validation, human review, execution state and explicit cost boundaries.
+- **Operations:** Railway, Neon, Render, failure investigation and lifecycle consistency.
 
-Philosophy — UNESP · Pedagogy — UNIVESP (in progress). Critical thinking,
-education, design and operations shape how I investigate problems and build
-systems for people.
+[Engineering notes: building reliable commerce automation](engineering-notes.md) · [Educational tenant and event contracts](https://github.com/elidadutra187/eluna-lab-showcase/tree/main/packages/tenant-contracts)
 
-**Brazil · Remote collaboration in commerce software, AI, product and automation.**
+Commercial source and merchant information remain private. Public examples use fictional data and document their limitations.
+
+## Community and contribution
+
+[NubeSDK #725](https://github.com/TiendaNube/nube-sdk/issues/725) — a requirement proposal for replacing primary storefront navigation while preserving keyboard access and restoring the native menu. Opened 28 November 2026; open status verified 18 December 2026. This is a design/requirement contribution, not accepted SDK code.
+
+[Public contribution activity](https://github.com/elidadutra187#js-contribution-activity)
+
+## Philosophy, research and technology
+
+Philosophy — UNESP · Pedagogy — UNIVESP (in progress).
+
+I combine philosophical inquiry, analytical thinking and software engineering to build technology that solves real human and business problems.
+
+[Materialidades e Educação em Rede](https://github.com/elidadutra187/materialidades-educacao-em-rede) · [Interactive conceptual map](https://mapa-interativo-production.up.railway.app/)
+
+**Brazil · Open to remote collaboration in product, growth, commerce engineering and automation.**
