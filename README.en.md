@@ -1,4 +1,4 @@
-![Élida Dutra — I turn commerce problems into software](assets/profile-hero.svg)
+![Élida Dutra — I turn commerce problems into software](assets/profile-banner.svg)
 
 **Founder @ ELUNA Lab · E-commerce Product & Growth Engineering · AI & Automation**
 
