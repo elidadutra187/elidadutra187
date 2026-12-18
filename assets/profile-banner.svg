@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Élida Dutra — Founder at ELUNA Lab</title>
+  <desc id="desc">I turn commerce problems into software. Product and growth engineering, AI automation, SaaS, commerce APIs and analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10232c"/>
+      <stop offset=".67" stop-color="#12343a"/>
+      <stop offset="1" stop-color="#173d40"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#91e4d2" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#91e4d2" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="350" rx="24" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="347" rx="22.5" fill="none" stroke="#8adcc9" stroke-opacity=".18" stroke-width="3"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="56" y="57" fill="#a8e9d9" font-size="18" font-weight="700" letter-spacing="3.5">FOUNDER &amp; PRODUCT BUILDER · ELUNA LAB</text>
+    <text x="51" y="142" fill="#f7fbf9" font-size="75" font-weight="700" letter-spacing="-3">Élida Dutra</text>
+    <text x="56" y="198" fill="#a8e9d9" font-size="31" font-weight="600" letter-spacing="-.4">I turn commerce problems into software.</text>
+    <text x="56" y="239" fill="#d4e6e6" font-size="22">Product &amp; Growth Engineering · AI Automation</text>
+    <path d="M56 265H795" stroke="url(#line)" stroke-width="1.5"/>
+    <text x="56" y="306" fill="#c9dfdf" font-size="17" letter-spacing="1.25">SAAS  ·  COMMERCE APIS  ·  ANALYTICS  ·  BRAZIL</text>
+    <path d="M868 54V296" stroke="#b5eee0" stroke-opacity=".26" stroke-width="1.5"/>
+    <text x="1027" y="218" fill="#d5f2e8" font-family="Georgia,'Times New Roman',serif" font-size="148" font-weight="400" letter-spacing="-13" text-anchor="middle">ED<tspan fill="#7ad7c1" font-size="106">.</tspan></text>
+  </g>
+</svg>
